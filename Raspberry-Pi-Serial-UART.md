@@ -46,6 +46,8 @@ Note that the coloring above is according to the USB-to-serial cable linked abov
 4. You can then select 'Save setup as dfl' (save as default) and select 'Exit from Minicom'
 
 # Configuring Raspberry Pi OS
+This is not required for use with Hermes but might be useful for testing your serial adapter.
+
 1. Edit the boot config.txt to enable serial UART
     ```bash
     $ sudo nano /boot/config.txt
