@@ -1,10 +1,10 @@
 A GCC cross-compiler tool-chain needs to be built or installed for the `aarch64-elf` target.
 
 ## macOS
-Install `ninja` (build system like `make`).
+Install `cmake` and `ninja` (build system like `make`).
 
 ```bash
-$ brew install ninja
+$ brew install cmake ninja
 ```
 
 Install `aarch64-elf-gcc` (the `aarch64-elf` cross-compiler version of the GNU Compiler Collection) with the [Homebrew](https://brew.sh) package manager:
